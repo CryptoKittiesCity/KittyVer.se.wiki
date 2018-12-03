@@ -3,12 +3,12 @@ Welcome to the KittyVer.se wiki!
 # KittyVer.se
 Open-source RPG interface to the CryptoKitties platform
 
-Level 1 (Page) Prompt:
-Page (1st most accessible fancy) required to play
-
-Level 2 (Ducat) Prompt:
-Ducat (2nd most accessible fancy) requred to play
-
+## Levels
+1. [Page](Page)
+1. [Ducat](Ducat)
+1. [Purrity](Purrity)
+1. [Purrspero](Purrspero)
+1. [Swish](Swish)
 Etc.
 
 * [Setup](setup)
