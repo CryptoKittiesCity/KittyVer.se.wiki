@@ -6,6 +6,8 @@ Welcome to the KittyVer.se wiki!
 
 ## Setup
 
+[phaser-npm-webpack-typescript-starter-project](https://github.com/rroylance/phaser-npm-webpack-typescript-starter-project)
+
 1. [Electron](Electron)
 1. [Phaser](Phaser)
 
