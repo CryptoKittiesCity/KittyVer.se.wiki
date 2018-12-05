@@ -1,5 +1,3 @@
-https://github.com/rroylance/phaser-npm-webpack-typescript-starter-project
-
 **Use this app along with the [Electron API Demos](https://electronjs.org/#get-started) app for API code examples to help you get started.**
 
 A basic Electron application needs just these files:
