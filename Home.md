@@ -7,6 +7,7 @@ Welcome to the KittyVer.se wiki!
 ## Setup
 
 1. [Electron](Electron)
+1. [Phaser](Phaser)
 
 ## Levels
 
